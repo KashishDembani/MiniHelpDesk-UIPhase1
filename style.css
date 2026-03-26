@@ -1,0 +1,167 @@
+/* General Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-image: url("your-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 10px 20px;
+}
+
+.header .btn {
+    background: #ff4d4d; /* Logout button red */
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    padding: 6px 12px;
+    transition: background 0.3s;
+}
+
+.header .btn:hover {
+    background: #cc0000;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    gap: 20px;
+    background: rgba(50, 50, 50, 0.9);
+    padding: 10px 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s;
+    padding: 5px 8px;
+    border-radius: 4px;
+}
+
+.navbar a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Main Layout */
+.main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; /* Responsive for small screens */
+}
+
+/* Cards */
+.card {
+    flex: 1 1 300px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+/* Form Inputs */
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+.btn {
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    padding: 8px 12px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #555;
+}
+
+/* Delete Button */
+.deleteBtn {
+    margin-left: 10px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.deleteBtn:hover {
+    background: #c0392b;
+}
+
+/* Error Message */
+.error {
+    color: red;
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+    }
+    .card {
+        width: 100%;
+    }
+}
+ #ticketList li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.deleteBtn {
+  margin-left: auto;
+}
+.deleteBtn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.deleteBtn:hover {
+  background: #cc0000;
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* logo style */
+.logo-img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* push logout to right */
+.btn {
+  margin-left: auto;
+}

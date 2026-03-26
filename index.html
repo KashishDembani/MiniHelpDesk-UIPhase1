@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MiniHelpDesk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="header">
+    <h1>MiniHelpDesk</h1>
+
+    <img src="logo.png" class="logo-img" alt="logo">
+
+    <button class="btn">Logout</button>
+</header>
+<nav class="navbar">
+    <a href="#">Dashboard</a>
+    <a href="#">Tickets</a>
+    <a href="#">New Ticket</a>
+</nav>
+
+<main class="main">
+
+    <!-- Ticket List -->
+    <section class="card">
+        <h2>Tickets</h2>
+        <ul id="ticketList">
+            <li>Login issue <button class="deleteBtn">Delete</button></li>
+            <li>Page not loading <button class="deleteBtn">Delete</button></li>
+            <li>Password reset <button class="deleteBtn">Delete</button></li>
+            <li>Bug in system <button class="deleteBtn">Delete</button></li>
+            <li>Slow performance <button class="deleteBtn">Delete</button></li>
+        </ul>
+    </section>
+
+    <!-- Form -->
+    <section class="card">
+        <h2>Create Ticket</h2>
+
+        <form id="ticketForm">
+
+            <!--  Title -->
+            <label for="title">Title</label><br>
+            <input type="text" id="title" placeholder="Enter title"><br>
+
+            <!--  Description -->
+            <label for="desc">Description</label><br>
+            <textarea id="desc" placeholder="Enter description"></textarea><br>
+
+            <!-- Priority -->
+            <label for="priority">Priority</label><br>
+            <select id="priority">
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select><br>
+
+            <p id="error" class="error"></p>
+
+            <button type="submit" class="btn">Create</button>
+  
+  
+        </form>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
